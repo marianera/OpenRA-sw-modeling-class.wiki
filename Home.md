@@ -11,6 +11,12 @@ Selected open source project: [OpenRA](https://github.com/OpenRA/OpenRA)
 
 @AABADELR
 
+# What is OpenRA?
+
+![](https://avatars3.githubusercontent.com/u/409046?v=3&s=200)
+
+A Libre/Free Real Time Strategy game engine supporting early Westwood classics.
+
 # Purpose
 
 Describe the main requirements/features of OpenRA 
