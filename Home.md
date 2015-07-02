@@ -17,6 +17,14 @@ Selected open source project: [OpenRA](https://github.com/OpenRA/OpenRA)
 
 A Libre/Free Real Time Strategy game engine supporting early Westwood classics.
 
+# Introduction
+
+* OpenRA was created by fans for fans.
+* The OpenRA team is a group of developers from all over the world, contributing their time to build the best open-source RTS games (Real-time strategy).
+* updated to use the hardware acceleration of modern video cards using OpenGL and OpenAL.
+* Supports cross platform (It runs on Windows, Linux and Mac OS X).
+
+
 # Purpose
 
 Describe the main requirements/features of OpenRA 
