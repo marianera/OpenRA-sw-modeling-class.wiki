@@ -25,7 +25,7 @@ A Libre/Free Real Time Strategy game engine supporting early Westwood classics.
 * Supports cross platform (It runs on Windows, Linux and Mac OS X).
 
 
-# Purpose
+# Purpose of the SW-Moddeling class project
 
 Describe the main requirements/features of OpenRA 
 
