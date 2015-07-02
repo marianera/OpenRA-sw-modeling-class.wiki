@@ -17,6 +17,8 @@ Selected open source project: [OpenRA](https://github.com/OpenRA/OpenRA)
 
 A Libre/Free Real Time Strategy game engine supporting early Westwood classics.
 
+[trailer](https://www.youtube.com/watch?v=ueosN-JFqG0)
+
 # Introduction
 
 * OpenRA was created by fans for fans.
